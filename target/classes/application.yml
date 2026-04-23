@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: shipment-api
+  datasource:
+    url: jdbc:postgresql://localhost:5432/shipment_api
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: none
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+app:
+  jwt:
+    secret: "AXhYzC2IG4EwnPA8XeIO8yKjMWr1dogVTMmH6JFdRDetB_L_TrZ4TWPQ5rXZDCJYft67lyFM4ZbEpIeWpgIJ3w"
+  rate-limit:
+    per-minute: 1000

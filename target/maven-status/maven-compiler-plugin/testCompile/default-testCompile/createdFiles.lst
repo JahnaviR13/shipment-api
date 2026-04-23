@@ -1,0 +1,4 @@
+com/logistics/shipmentapi/service/ShipmentServiceTest.class
+com/logistics/shipmentapi/integration/PostgresSchemaIntegrationTest.class
+com/logistics/shipmentapi/service/RateLimiterServiceTest.class
+com/logistics/shipmentapi/web/ShipmentControllerTest.class
